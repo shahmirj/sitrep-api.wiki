@@ -17,8 +17,11 @@ And now you should be able to run `make test`.
 root@XXX:/repo# service mongodb start
 ```
 
+The run:
+
 ```
 root@XXX: /repo# make test
+```
 
 Here is a successful output:
 
