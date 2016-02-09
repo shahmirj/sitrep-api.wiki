@@ -15,9 +15,14 @@ And now you should be able to run `make test`.
 
 ```
 root@XXX:/repo# service mongodb start
- * Starting database mongodb        [ OK ]
+```
+
+```
 root@XXX: /repo# make test
-root@10f4d04efefd:/repo# make test
+
+Here is a successful output:
+
+```
 Environment set to testing.
 Connecting to 'mongodb://127.0.0.1:27017/sitrep_testing'.
 .......
